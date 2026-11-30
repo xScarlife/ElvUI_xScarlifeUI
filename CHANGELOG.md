@@ -1,15 +1,15 @@
-v1.50 12/11/2026
+v1.51 30/11/2026
 
 Patch Notes for ElvUI_xScarlifeUI Retail:
 • /
 
 Patch Notes for ElvUI_xScarlifeUI Classic Era:
-• Enabled power bar on target frame.
-• Enabled power bar on player frame.
+• /
 
 Patch Notes for ElvUI_xScarlifeUI Classic MoP:
 • /
 
 Patch Notes for ElvUI_xScarlifeUI WoW Forever:
-• Enabled power bar on target frame.
-• Enabled power bar on player frame.
+• Added a fourth action bar.
+• Moved the player cast bar back underneath the player frame.
+• Repositioned debuffs underneath the target frame.
